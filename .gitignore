@@ -1,0 +1,97 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# DICOM and medical datasets
+*.dcm
+*.dicom
+*.ima
+*.nii
+*.nii.gz
+*.mha
+*.mhd
+
+# Dataset and downloaded data
+dataset/
+data/
+datasets/
+downloads/
+*_downloads/
+s5cmd_staging/
+roi_crop_downloads/
+
+# Machine Learning models and weights
+*.h5
+*.hdf5
+*.keras
+*.weights
+*.weights.h5
+*.ckpt
+*.pb
+saved_model/
+checkpoints/
+models/
+
+# Generated outputs
+runs/
+logs/
+outputs/
+results/
+predictions/
+segmentation_validation/
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+
+# Reports and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.csv
+*.xlsx
+
+# Secrets
+.env
+.env.*
+!.env.example
+secrets.json
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Experimental folders
+backup_cnn/
+results*/
+training_results/
+evaluation/
+dicom_previews/
+image_quality_review/
+test_download/
+
+# Dataset identifiers and download manifests
+selected_series_uids.txt
+malignant_remaining_s5cmd.txt
+malignant_test_s5cmd.txt
+random_malignant_*.txt
+download_failures.txt
+
+# Keep only the production model required by app.py
+!results_mobilenet_transfer/
+results_mobilenet_transfer/*
+!results_mobilenet_transfer/best_mobilenet_transfer.keras
