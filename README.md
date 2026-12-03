@@ -1,4 +1,4 @@
-\# Breast Cancer Detection
+ Breast Cancer Detection
 
 
 
@@ -6,7 +6,7 @@ An experimental deep learning application for mammography image classification u
 
 
 
-\## Overview
+ Overview
 
 
 
@@ -14,9 +14,9 @@ This research project explores deep learning techniques for classifying mammogra
 
 
 
-\- Benign
+ Benign
 
-\- Malignant
+ Malignant
 
 
 
@@ -24,145 +24,144 @@ It provides a web interface built with Streamlit, allowing users to upload an im
 
 
 
-\*\*Important:\*\* This is an experimental research prototype, not a certified medical device. It must not be used for medical diagnosis, screening, or treatment decisions.
+Important: This is an experimental research prototype, not a certified medical device. It must not be used for medical diagnosis, screening, or treatment decisions.
 
 
 
-\## Features
+ Features
 
 
 
-\- MobileNetV2 transfer learning architecture
+ MobileNetV2 transfer learning architecture
 
-\- Mammography image classification
+ Mammography image classification
 
-\- Image resizing and preprocessing
+ Image resizing and preprocessing
 
-\- 224 × 224 input resolution
+ 224 × 224 input resolution
 
-\- Streamlit web interface
+ Streamlit web interface
 
-\- Prediction probability visualization
+ Prediction probability visualization
 
-\- Configurable classification threshold
+ Configurable classification threshold
 
-\- Processed image preview
-
-
-
-\## Technology Stack
+ Processed image preview
 
 
 
-\- Python
-
-\- TensorFlow / Keras
-
-\- MobileNetV2
-
-\- NumPy
-
-\- Pillow
-
-\- Streamlit
-
-\- Scikit-learn
-
-\- pydicom
-
-\- OpenCV
+ Technology Stack
 
 
 
-\## Project Structure
+ Python
+
+TensorFlow / Keras
+
+ MobileNetV2
+
+ NumPy
+
+ Pillow
+
+ Streamlit
+
+ Scikit-learn
+
+ pydicom
+
+ OpenCV
 
 
 
-```text
-
-BreastCancerDetection/
-
-├── app.py
-
-├── requirements.txt
-
-├── README.md
-
-├── .gitignore
-
-└── results\_mobilenet\_transfer/
-
-&#x20;   └── best\_mobilenet\_transfer.keras
-
-```
+ Project Structure
 
 
 
-\## Installation
+text
+
+BreastCancerDetection
+
+ app.py
+
+ requirements.txt
+
+ README.md
+
+ .gitignore
+
+ results\_mobilenet\_transfer/
+
+ best\_mobilenet\_transfer.keras
 
 
 
-\### 1. Clone the repository
+
+
+ Installation
+
+
+ 1. Clone the repository
 
 
 
-```bash
+bash
 
 git clone https://github.com/YOUR\_USERNAME/BreastCancerDetection.git
 
 cd BreastCancerDetection
 
-```
 
 
 
-\### 2. Create a virtual environment
+
+ 2. Create a virtual environment
 
 
 
-```bash
+bash
 
 python -m venv .venv
 
-```
 
 
 
-\### 3. Activate the environment on Windows
+
+ 3. Activate the environment on Windows
 
 
 
-```powershell
+powershell
 
 .venv\\Scripts\\Activate.ps1
 
-```
 
 
 
-\### 4. Install dependencies
+
+ 4. Install dependencies
 
 
 
-```bash
+bash
 
 python -m pip install --upgrade pip
 
 pip install -r requirements.txt
 
-```
 
 
 
-\## Run the Application
+
+ Run the Application
 
 
 
-```bash
+bash
 
 streamlit run app.py
 
-```
+
 
 
 
@@ -170,21 +169,21 @@ Open the local URL displayed in the terminal.
 
 
 
-\## Model Information
+ Model Information
 
 
 
-\- Architecture: MobileNetV2
+ Architecture: MobileNetV2
 
-\- Learning approach: Transfer Learning
+ Learning approach: Transfer Learning
 
-\- Input dimensions: 224 × 224 pixels
+ Input dimensions: 224 × 224 pixels
 
-\- Input channels: RGB
+ Input channels: RGB
 
-\- Output: Binary classification probability
+ Output: Binary classification probability
 
-\- Classification threshold: 0.453
+ Classification threshold: 0.453
 
 
 
@@ -192,15 +191,15 @@ The application expects the trained model at:
 
 
 
-```text
+text
 
 results\_mobilenet\_transfer/best\_mobilenet\_transfer.keras
 
-```
 
 
 
-\## Supported Image Formats
+
+ Supported Image Formats
 
 
 
@@ -208,19 +207,18 @@ The current web interface accepts:
 
 
 
-\- PNG
+ PNG
 
-\- JPG
+ JPG
 
-\- JPEG
+ JPEG
 
 
 
 DICOM files are not currently supported by the web interface.
 
 
-
-\## Dataset
+ Dataset
 
 
 
@@ -232,7 +230,7 @@ The dataset is not included in this repository. Users must obtain the dataset fr
 
 
 
-\## Research Disclaimer
+ Research Disclaimer
 
 
 
@@ -240,19 +238,19 @@ This software is provided for educational and research purposes only.
 
 
 
-\- Model predictions are not medical diagnoses.
+Model predictions are not medical diagnoses.
 
-\- Predictions may be incorrect.
+ Predictions may be incorrect.
 
-\- The model has not been clinically validated.
+ The model has not been clinically validated.
 
-\- Do not use this software to make patient-care decisions.
+ Do not use this software to make patient-care decisions.
 
-\- Consult qualified healthcare professionals for medical assessment.
+ Consult qualified healthcare professionals for medical assessment.
 
 
 
-\## License
+ License
 
 
 
